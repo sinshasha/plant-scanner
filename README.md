@@ -2,9 +2,9 @@
 
 Take a photo of a sick plant. The app names the likely problem and suggests specific treatments, with amounts and how often to use them. It is free, needs no account, and gives you 3 scans a day.
 
-### [Download for Android](https://github.com/sinshasha/plant-scanner/releases/latest/download/plant-scanner.apk)
+### [Download for Android](https://github.com/sinshasha/plant-scanner/raw/main/plant-scanner.apk)
 
-**This is an early test version.** The diagnosis comes from AI and can be wrong. Check before you treat a plant you plan to eat, and always follow the label on any product you buy.
+**This is an early test version (0.4).** The diagnosis comes from AI and can be wrong. Check before you treat a plant you plan to eat, and always follow the label on any product you buy.
 
 <img src="1-scan.png" width="240" alt="Scan screen"> <img src="4-remedies.png" width="240" alt="Remedies screen with amounts">
 
